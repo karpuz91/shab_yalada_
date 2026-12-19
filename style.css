@@ -238,12 +238,12 @@ h1 {
 
 .sakht {
     position: fixed;
-    bottom: 15px;
     right: 15px;
+    bottom: 10px;
     color: gold;
-    text-shadow: 0 4px 3px black;
-    font-size: small;
-    z-index: 100;
+    font-size: 12px;
+    text-shadow: 0 2px 3px black;
+    z-index: 9999;
     margin: 0;
 }
 
