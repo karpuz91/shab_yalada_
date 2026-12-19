@@ -237,15 +237,14 @@ h1 {
 }
 
 .sakht {
+    position: fixed;
+    bottom: 15px;
+    right: 15px;
     color: gold;
-    text-shadow: black 0px 4px 0;
+    text-shadow: 0 4px 3px black;
     font-size: small;
-    position: fixed !important;
-    right: 10px !important;
-    bottom: 10px !important;
-    left: auto !important;
-    top: auto !important;
-    margin: 0 !important;
+    z-index: 100;
+    margin: 0;
 }
 
 /* MOBILE */
