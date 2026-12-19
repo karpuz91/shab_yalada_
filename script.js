@@ -5,8 +5,8 @@ function openEnvelope() {
 
 window.addEventListener('DOMContentLoaded', () => {
     const urlParams = new URLSearchParams(window.location.search);
-    const recipient = urlParams.get('to'); 
-    const customText = urlParams.get('text'); 
+    const recipient = urlParams.get('to');
+    const customText = urlParams.get('text');
 
     const titleElement = document.querySelector('.letter h2');
     const textElement = document.querySelector('.letter p');
@@ -14,17 +14,35 @@ window.addEventListener('DOMContentLoaded', () => {
     // لیست افراد ثابت با پیام‌های مشخص
     const customMessages = {
         "بابا": "پدر عزیز و ارجمندم؛ حضور شما مایه دلگرمی من است. یلدایتان مبارک ❤️",
-        "مامان": "مادر مهربانم؛ گرمای وجود شما محفل‌بخش طولانی‌ترین شب سال است. یلدا مبارک ❤️"
+        "مامان": "مادر مهربانم؛ گرمای وجود شما محفل‌بخش طولانی‌ترین شب سال است. یلدا مبارک ❤️",
+        "عمه زهرا": "پدر عزیز و ارجمندم؛ حضور شما مایه دلگرمی من است. یلدایتان مبارک ❤️",
+        "عمه اکرم": "مادر مهربانم؛ گرمای وجود شما محفل‌بخش طولانی‌ترین شب سال است. یلدا مبارک ❤️",
+        "دایی یدالله": "پدر عزیز و ارجمندم؛ حضور شما مایه دلگرمی من است. یلدایتان مبارک ❤️",
+        "دایی اسدلله": "مادر مهربانم؛ گرمای وجود شما محفل‌بخش طولانی‌ترین شب سال است. یلدا مبارک ❤️",
+        "دایی سعید": "پدر عزیز و ارجمندم؛ حضور شما مایه دلگرمی من است. یلدایتان مبارک ❤️",
+        "مامان صونا": "مادر مهربانم؛ گرمای وجود شما محفل‌بخش طولانی‌ترین شب سال است. یلدا مبارک ❤️",
+        "عمو رضا": "پدر عزیز و ارجمندم؛ حضور شما مایه دلگرمی من است. یلدایتان مبارک ❤️",
+        "عمو غلامرضا": "مادر مهربانم؛ گرمای وجود شما محفل‌بخش طولانی‌ترین شب سال است. یلدا مبارک ❤️",
+        "زنمو مریم": "مادر مهربانم؛ گرمای وجود شما محفل‌بخش طولانی‌ترین شب سال است. یلدا مبارک ❤️",
+        "زندایی یلدا": "مادر مهربانم؛ گرمای وجود شما محفل‌بخش طولانی‌ترین شب سال است. یلدا مبارک ❤️",
+        "زندایی مرضیه": "مادر مهربانم؛ گرمای وجود شما محفل‌بخش طولانی‌ترین شب سال است. یلدا مبارک ❤️",
+        "هستی": "مادر مهربانم؛ گرمای وجود شما محفل‌بخش طولانی‌ترین شب سال است. یلدا مبارک ❤️",
+        "سنا": "مادر مهربانم؛ گرمای وجود شما محفل‌بخش طولانی‌ترین شب سال است. یلدا مبارک ❤️",
+        "پارسا": "مادر مهربانم؛ گرمای وجود شما محفل‌بخش طولانی‌ترین شب سال است. یلدا مبارک ❤️",
+        "پرنیان": "مادر مهربانم؛ گرمای وجود شما محفل‌بخش طولانی‌ترین شب سال است. یلدا مبارک ❤️",
+        "زندایی فرزانه": "مادر مهربانم؛ گرمای وجود شما محفل‌بخش طولانی‌ترین شب سال است. یلدا مبارک ❤️",
+        "حسین": "مادر مهربانم؛ گرمای وجود شما محفل‌بخش طولانی‌ترین شب سال است. یلدا مبارک ❤️",
+        "علیرضا": "مادر مهربانم؛ گرمای وجود شما محفل‌بخش طولانی‌ترین شب سال است. یلدا مبارک ❤️",
     };
 
     // اگر اسم خاصی مثل بابا یا مامان بود
     if (recipient && customMessages[recipient]) {
-        if(titleElement) titleElement.textContent = `برای ${recipient} عزیز ❤️`;
-        if(textElement) textElement.textContent = customMessages[recipient];
-    } 
+        if (titleElement) titleElement.textContent = `برای ${recipient} عزیز ❤️`;
+        if (textElement) textElement.textContent = customMessages[recipient];
+    }
     // اگر متن دلخواهی (text) در لینک بود
     else if (customText) {
-        if(titleElement) titleElement.textContent = "یک پیام یلدایی برای شما ❤️";
-        if(textElement) textElement.textContent = decodeURIComponent(customText);
+        if (titleElement) titleElement.textContent = "یک پیام یلدایی برای شما ❤️";
+        if (textElement) textElement.textContent = decodeURIComponent(customText);
     }
 });
