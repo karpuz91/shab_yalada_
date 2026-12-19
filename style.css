@@ -286,7 +286,7 @@ h1 {
     color: gold;
     text-shadow: black 0px 4px 0;
     font-size: small;
-    position: relative;
-    top: 10px;
-    left: 10px;
+    position: absolute;
+    right: 20px;
+    bottom: 10px;
 }
