@@ -236,6 +236,18 @@ h1 {
     opacity: 0;
 }
 
+.sakht {
+    color: gold;
+    text-shadow: black 0px 4px 0;
+    font-size: small;
+    position: fixed !important;
+    right: 10px !important;
+    bottom: 10px !important;
+    left: auto !important;
+    top: auto !important;
+    margin: 0 !important;
+}
+
 /* MOBILE */
 @media (max-width: 480px) {
     h1 {
@@ -281,12 +293,4 @@ h1 {
     .envelope.open .letter {
         transform: translateY(-95px);
     }
-}
-.sakht{
-    color: gold;
-    text-shadow: black 0px 4px 0;
-    font-size: small;
-    position: absolute;
-    right: 20px;
-    bottom: 10px;
 }
