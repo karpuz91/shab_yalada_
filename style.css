@@ -282,3 +282,7 @@ h1 {
         transform: translateY(-95px);
     }
 }
+.sakht{
+    color: gold;
+    text-shadow: black 0px 4px 0;
+}
