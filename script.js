@@ -6,7 +6,7 @@ window.addEventListener('DOMContentLoaded', () => {
     const urlParams = new URLSearchParams(window.location.search);
     const recipient = urlParams.get('name') || urlParams.get('to');
     const customText = urlParams.get('text');
-    const titleElement = document.querySelector('.letter h2');
+    const titleElement = document.querySelector('.letter h2'); 
     const textElement = document.querySelector('.letter p');
     const customMessages = {
         "بابا": "پدر عزیز و ارجمندم؛ حضور شما مایه دلگرمی من است. یلدایتان مبارک ❤️",
